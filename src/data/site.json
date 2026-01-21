@@ -1,0 +1,97 @@
+{
+  "company": {
+    "name": "Stimler Law Offices",
+    "tagline": "Estate Planning, Trust & Probate Law",
+    "description": "The attorneys at Stimler Law Offices serve their clients in the areas of Business Law, Real Estate Law, Wills, Trusts & Estate Planning, and Business Environmental Law. They offer attentive and experienced legal counsel in the acquisition or sale of industrial/commercial properties, refinancing, business structure design and business succession plans.",
+    "phone": "330-252-0300",
+    "email": null,
+    "address": "1700 W. Market Street, #216, Akron, OH 44313",
+    "hours": null
+  },
+  "branding": {
+    "logo": "https://res.cloudinary.com/dil14r8je/image/upload/v1769036406/auto-site-builder/Stimler%20Law%20Offices/image_0.png",
+    "primaryColor": "#1e3a5f",
+    "secondaryColor": null
+  },
+  "hero": {
+    "headline": "Estate Planning, Trust & Probate Law",
+    "subheadline": "Attentive and experienced legal counsel for your business and personal needs",
+    "cta": {
+      "label": "Contact Us",
+      "href": "/contact"
+    },
+    "secondaryCta": null,
+    "backgroundImage": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1920&h=1080&fit=crop&q=80"
+  },
+  "sections": {
+    "about": {
+      "headline": "About Us",
+      "content": "The attorneys at Stimler Law Offices serve their clients in the areas of Business Law; Real Estate Law; Wills, Trusts & Estate Planning; and Business Environmental Law. They offer attentive and experienced legal counsel in the acquisition or sale of industrial/commercial properties, refinancing, business structure design and business succession plans. Attorney James Stimler has extensive interdisciplinary skills to assist clients in the management of their personal and business assets. Clients operating small businesses to multi-million dollar companies or professional offices have benefited from the thorough and dedicated work of Stimler Law Offices.",
+      "image": "https://plus.unsplash.com/premium_photo-1743020414634-7f9e0550ba5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8bGF3JTIwb2ZmaWNlJTIwaW50ZXJpb3IlMjBwcm9mZXNzaW9uYWx8ZW58MHwwfHx8MTc2ODk0MTU4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "values": [
+        {
+          "title": "Experienced Counsel",
+          "description": "Decades of experience helping clients achieve their legal goals"
+        },
+        {
+          "title": "Comprehensive Services",
+          "description": "Business Law, Real Estate, Estate Planning, and Environmental Law"
+        },
+        {
+          "title": "Personal Attention",
+          "description": "Thorough and dedicated work for each client"
+        }
+      ]
+    },
+    "services": {
+      "headline": "Practice Areas"
+    },
+    "team": {
+      "headline": "Our Attorneys"
+    },
+    "testimonials": {
+      "headline": "What Our Clients Say"
+    },
+    "contact": {
+      "headline": "Contact Us"
+    }
+  },
+  "navigation": {
+    "items": [
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Blog",
+        "href": "/blog"
+      },
+      {
+        "label": "FAQ",
+        "href": "/faq"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    ],
+    "ctaButton": {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 Stimler Law Offices. All rights reserved.",
+    "socialLinks": {
+      "facebook": null
+    }
+  },
+  "seo": {
+    "title": "Stimler Law Offices - About",
+    "description": "The attorneys at Stimler Law Offices serve their clients in the areas of Business Law, Real Estate Law, Wills, Trusts & Estate Planning, and Business Environmental Law.  Attorney James Stimler is one of a small group of attorneys in Ohio who has earned th"
+  }
+}
